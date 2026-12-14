@@ -81,11 +81,21 @@ Multiple ignore patterns can be provided as a single string separated by `|` (pi
 
 ## Installation
 
-### Windows package manager
+### Windows (WinGet)
 
-Jalebi's WinGet package submission has passed CI checks and is awaiting maintainer review.
+Jalebi is available through the Windows Package Manager (WinGet).
 
-Until the package is approved and published, Windows users can install Jalebi using the prebuilt binary from [GitHub Releases](https://github.com/bhardwaj-shubham/jalebi/releases).
+Install using:
+
+```powershell
+winget install ItsB.Jalebi
+```
+
+Upgrade to the latest version:
+
+```powershell
+winget upgrade ItsB.Jalebi
+```
 
 ### Homebrew (macOS)
 
@@ -95,7 +105,7 @@ brew install --cask bhardwaj-shubham/tap/jalebi
 
 ### Download a binary
 
-Download the latest release for your platform from the [GitHub Releases](https://github.com/bhardwaj-shubham/jalebi/releases) page.
+Download the latest release for your platform from [GitHub Releases](https://github.com/bhardwaj-shubham/jalebi/releases).
 
 Jalebi provides prebuilt release binaries for Linux, macOS, and Windows.
 
