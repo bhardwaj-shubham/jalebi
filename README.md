@@ -103,6 +103,14 @@ winget upgrade ItsB.Jalebi
 brew install --cask bhardwaj-shubham/tap/jalebi
 ```
 
+### Go install
+
+If you have Go installed, you can install Jalebi directly:
+
+```bash
+go install github.com/bhardwaj-shubham/jalebi/cmd/jalebi@latest
+```
+
 ### Download a binary
 
 Download the latest release for your platform from [GitHub Releases](https://github.com/bhardwaj-shubham/jalebi/releases).
