@@ -5,10 +5,30 @@ import (
 	"context"
 	"fmt"
 	"os"
+	"runtime/debug"
 	"slices"
+	"strings"
 )
 
-var version = "dev"
+var (
+	version = "dev"
+	commit  = "none"
+	date    = "unknown"
+)
+
+func resolveVersion() string {
+	if version != "dev" {
+		return version
+	}
+
+	if info, ok := debug.ReadBuildInfo(); ok {
+		if v := info.Main.Version; v != "" && v != "(devel)" {
+			return strings.TrimPrefix(v, "v")
+		}
+	}
+
+	return version
+}
 
 func CmdArgs(ctx context.Context, args []string) error {
 	cfg, err := ParseFlags(args, os.Stderr)
@@ -21,7 +41,7 @@ func CmdArgs(ctx context.Context, args []string) error {
 	}
 
 	if cfg.ShowVersion {
-		fmt.Println("Jalebi:", version)
+		fmt.Println("Jalebi:", resolveVersion())
 		return nil
 	}
 
