@@ -4,6 +4,10 @@ Jalebi is a small Go CLI for getting a quick overview of a software project.
 
 It scans a project directory to report its structure, top programming languages, and developer notes such as `TODO`, `FIXME`, `BUG`, `REFACTOR`, `HACK`, and `NOTE`.
 
+<p align="center">
+  <img src="assets/demo.gif" alt="Jalebi CLI Demo" width="900"/>
+</p>
+
 ## Project Status
 
 Jalebi is currently in maintenance mode.
